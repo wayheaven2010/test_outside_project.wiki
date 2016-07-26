@@ -28,4 +28,6 @@ we have two method named get and insert
 
 
 ##Security 安全性##
-所有API請求，皆須先使用帳號密碼登入。若為非法使用者 API的返回訊息為字串 : 
+所有API請求，皆須先使用帳號密碼登入取得認證後。若為非法使用者 API的返回訊息為字串 : 
+
+為了方便快速開發，我們先使用瀏覽器登入後台，在view中直接開發程式即可。
