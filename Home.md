@@ -1,6 +1,7 @@
 
 <code> 
 
-原始碼 
+<?php 
+echo 'hello';exit;
 
 </code>
