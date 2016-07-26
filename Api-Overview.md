@@ -8,16 +8,19 @@ we have two method named get and insert
 
 ##OTHER PARAMETERS QUERY參數##
 請參閱API REFERENCE 章節<br>
-`[http_host]/admin/api/liananApi/get?req=list&handle=1`<br>
-呼叫範例(jQuery)
-`<br>
-var obj = {<br>
-    req : list,<br>
-    handle : 1,<br>
-};<br>
-var url = 'http://lianan-211.kitty-rock.com/admin/api/liananApi/get';<br>
-$.get(url,obj,function(res){<br>
-    // data handle.....<br>
-    console.log(res);<br>
-})<br>
+
+
+`[http_host]/admin/api/liananApi/get?req=list&handle=1` 
+<br>
+呼叫範例(jQuery)<br>
+<br>
+>var obj = {<br>
+>&ensp;&ensp;&ensp;&ensp;req : list,<br>
+>&ensp;&ensp;&ensp;&ensp;handle : 1,<br>
+>};<br>
+>var url = 'http://lianan-211.kitty-rock.com/admin/api/liananApi/get';<br>
+>$.get(url,obj,function(res){<br>
+>&ensp;&ensp;&ensp;&ensp;// data handle.....<br>
+>&ensp;&ensp;&ensp;&ensp;console.log(res);<br>
+>});<br>
 `
