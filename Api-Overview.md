@@ -23,7 +23,7 @@ we have two method named get and insert
 >&ensp;&ensp;&ensp;&ensp;// data handle.....<br>
 >&ensp;&ensp;&ensp;&ensp;console.log(res);<br>
 >});<br>
-`
+
 
 
 
